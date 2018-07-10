@@ -1,0 +1,3 @@
+```
+$ scontrol show reservation
+```
